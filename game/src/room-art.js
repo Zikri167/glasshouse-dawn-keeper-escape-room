@@ -999,7 +999,7 @@ function drawPool(ctx, state, t) {
 
 // ------------------------------------------------------- foreground
 function drawForegroundPlants(ctx, t) {
-  drawMonstera(ctx, 6, 640, 0.66, t, 4242);
+  drawMonstera(ctx, -26, 646, 0.58, t, 4242);
   drawFern(ctx, 1236, 630, 0.92, t, 777);
   drawFern(ctx, 516, 634, 0.48, t, 778);
   drawMonstera(ctx, 786, 636, 0.44, t, 4243);
